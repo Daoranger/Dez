@@ -7,8 +7,8 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
 
-    pkg_path = get_package_share_directory('deskbot_description')
-    urdf_path = os.path.join(pkg_path, 'urdf', 'deskbot.urdf')
+    pkg_path = get_package_share_directory('dez_description')
+    urdf_path = os.path.join(pkg_path, 'urdf', 'dez.urdf')
 
     with open(urdf_path, 'r') as f:
         robot_description = f.read()
