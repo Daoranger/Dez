@@ -25,7 +25,7 @@ def generate_launch_description():
         ),
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(gz_sim_path),
-            launch_arguments={'gz_args': f'{deskworld_path}'}.items(),
+            launch_arguments={'gz_args': f'{world_path}'}.items(),
         ),
         Node(
             package='ros_gz_sim',
